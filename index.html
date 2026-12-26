@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dance44sam's games and tools</title>
+<meta name="description" content="Games and tools by Dance44sam that run in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--ink:#f3f1ea;--soft:#a9b4c4;--sky:#101a2b;--card:#1a2740;--line:#2c3d5e;--sun:#ffc94d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+main,header,footer{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding-top:40px;padding-bottom:20px}
+h1{margin:0;font-size:clamp(30px,6vw,46px);line-height:1.1;letter-spacing:-.02em}
+header p,footer{color:var(--soft)}header p{margin:8px 0 0}
+a{color:inherit}
+.games{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));list-style:none;margin:0;padding:0}
+.games li{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.games li:hover{border-color:var(--sun)}
+.games li:focus-within{outline:3px solid var(--sun);outline-offset:2px}
+.games img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.text{padding:14px 16px 16px}
+h2{margin:0;font-size:19px;line-height:1.25}
+h2 a{text-decoration:none;outline:none}
+h2 a::after{content:"";position:absolute;inset:0}
+.text p{margin:4px 0 0;color:var(--soft)}
+.extra{position:relative;display:inline-block;margin-top:10px;color:var(--sun)}
+.big{grid-column:1/-1}
+@media(min-width:760px){.big{flex-direction:row!important}.big img{width:62%;aspect-ratio:2/1}.big .text{align-self:center;padding:24px}.big h2{font-size:30px}}
+.part{margin:36px 0 14px;font-size:26px}
+footer{padding-top:32px;padding-bottom:40px}
+</style>
+</head>
+<body>
+<header>
+<h1>Dance44sam's games</h1>
+<p>Pick one and play it right here in your browser.</p>
+</header>
+<main>
+<!-- To add a game, copy one <li> block, change the link, picture and text, and put the picture in the pictures folder. -->
+<ul class="games">
+<li class="big"><img src="pictures/lone-engineer.jpg" alt="A rocket standing on a grassy field"><div class="text"><h2><a href="/lone-engineer/">Lone Engineer</a></h2><p>Gather, build, and launch your own rockets in first person. Fly to the Moon, alone or with friends.</p><a class="extra" href="https://github.com/Dance44sam/lone-engineer/releases/latest">Download the standalone version</a></div></li>
+<li><img src="pictures/spacetaxi.jpg" alt="A shuttle above a ringed planet"><div class="text"><h2><a href="/spacetaxi/">Shuttle Service</a></h2><p>Fly passengers between 30 small worlds, alone or with other pilots.</p></div></li>
+<li><img src="pictures/nine.svg" alt="The 9.8 logo"><div class="text"><h2><a href="/9.8Web/">9.8</a></h2><p>A browser port of the 9.8 demo. It takes a while to start. If it stays blank, reload the page.</p></div></li>
+<li><img src="pictures/hotdog.jpg" alt="A big hotdog to click"><div class="text"><h2><a href="/Hotdogclicker/">Hotdog Clicker</a></h2><p>Click the hotdog, then visit the market.</p></div></li>
+<li><img src="pictures/miner.jpg" alt="The start screen with a green play button"><div class="text"><h2><a href="/Miner/">Hole Diggers</a></h2><p>Dig, collect minerals and craft.</p></div></li>
+<li><img src="pictures/toolgun.jpg" alt="A stick figure and a row of tools"><div class="text"><h2><a href="/ToolgunPlayground/">Toolgun Playground</a></h2><p>A sandbox with a whole row of tools to play with.</p></div></li>
+<li><img src="pictures/space.jpg" alt="Two spaceships among asteroids"><div class="text"><h2><a href="/space/">Space Shooters</a></h2><p>Little spaceships among the asteroids.</p></div></li>
+<li><img src="pictures/planetcrafter.jpg" alt="Stars and the text Q to build"><div class="text"><h2><a href="/PlanetCrafter/">Planet Crafter 2D</a></h2><p>Press Q and start building in space.</p></div></li>
+<li><img src="pictures/flappy.jpg" alt="A bird flying over a city"><div class="text"><h2><a href="/LUOKANPELIPELI/">Flappy Bird</a></h2><p>Tap to keep the bird in the air.</p></div></li>
+<li><img src="pictures/toiliet.jpg" alt="A pink, yellow and green skewer character"><div class="text"><h2><a href="/Toiliet/">Toiliet</a></h2><p>Click to start and see what happens.</p></div></li>
+</ul>
+<h2 class="part">Tools</h2>
+<ul class="games">
+<li><img src="pictures/trailmakers.jpg" alt="The mod editor with blocks on the left"><div class="text"><h2><a href="/Trailmakers-code-editor/">Trailmakers Mod Studio</a></h2><p>Make Trailmakers mods with blocks or Lua code.</p></div></li>
+<li><img src="pictures/gravimeter.jpg" alt="The gravimeter's start screen"><div class="text"><h2><a href="/Gsensor/">Gravimeter</a></h2><p>Measure gravity with your phone. Lay it flat and still.</p></div></li>
+</ul>
+</main>
+<footer>More on <a href="https://github.com/Dance44sam">my GitHub page</a>.</footer>
+</body>
+</html>
